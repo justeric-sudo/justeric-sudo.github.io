@@ -22,17 +22,22 @@ h2,h3{margin:0;letter-spacing:-.045em}h2{font-size:26px}h3{font-size:30px}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 article{background:var(--panel);border-radius:19px;border:1px solid var(--line);overflow:hidden;display:flex;flex-direction:column;--hi:var(--green)}
 article:nth-child(2){--hi:var(--purple)}article:nth-child(3){--hi:var(--blue)}
-figure{margin:0;background:radial-gradient(ellipse at 70% 105%,color-mix(in srgb,var(--hi) 33%,transparent),transparent 68%),color-mix(in srgb,var(--hi) 9%,var(--bg));padding:27px 8% 0;overflow:hidden}
-.mock{background:#10131d;color:#fff;font:12px/1.4 Consolas,monospace;border:1px solid #45485a;border-bottom:0;box-shadow:0 10px 30px #0004;border-radius:10px 10px 0 0;height:159px;padding:14px;overflow:hidden}
-.mock b{font:600 13px Arial;display:flex;align-items:center;gap:7px;margin-bottom:15px}.mock b:before{content:"";width:9px;height:9px;border-radius:50%;background:var(--ink)}
-.mock i{margin-left:auto;color:#969cb1;letter-spacing:4px}.mock strong{font-size:21px}.mock em{font-style:normal;color:var(--ink);float:right}
-.mock svg{width:100%;height:70px}.track{height:5px;border-radius:5px;background:#353747;margin:10px 0 14px;overflow:hidden}.track div{height:100%;background:var(--ink)}.resolution{text-align:center;padding:17px 0;background:repeating-linear-gradient(90deg,#ffffff0a 0 1px,transparent 1px 14px),#1e2735;margin-bottom:10px;color:var(--ink);font-weight:bold;font-size:19px}
+figure{margin:0;background:radial-gradient(ellipse at 70% 105%,color-mix(in srgb,var(--hi) 33%,transparent),transparent 68%),color-mix(in srgb,var(--hi) 9%,var(--bg));padding:18px;overflow:hidden}
+.shot{display:grid;place-items:center;position:relative;width:100%;aspect-ratio:1.6;cursor:zoom-in}
+.shot img{position:absolute;max-height:100%;max-width:100%;border-radius:4px;box-shadow:0 5px 16px #0003}
+.shot:focus-visible{outline:3px solid var(--hi);outline-offset:3px}
+.shot:hover img{outline:2px solid var(--hi)}
+dialog{background:var(--panel);color:var(--fg);border:1px solid var(--line);border-radius:14px;padding:12px;max-width:96vw;max-height:96dvh}
+dialog::backdrop{background:#050810da}
+dialog img{display:block;max-width:calc(96vw - 28px);max-height:calc(96dvh - 88px);margin:auto}
+dialog form{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-bottom:10px}
+dialog button{flex:none;font-size:22px}
 .body{padding:22px;display:flex;flex:1;flex-direction:column;gap:14px}.title{display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap}
 .tag{color:var(--hi);letter-spacing:0;font-size:12px;text-transform:none}.body p{flex:1}.download{background:var(--hi);color:var(--bg);font-size:15px;font-weight:700;text-align:center;padding:12px;border-radius:9px;margin-top:4px}
 .links,.stats{display:flex;gap:13px;justify-content:space-between;flex-wrap:wrap;font-size:14px}.stats{color:var(--sub);font-size:12px;border-top:1px solid var(--line);padding-top:14px}
 .note{margin:16px 0 54px;font-size:13px}details{border-top:1px solid var(--line);padding:20px 0}summary{cursor:pointer;font-weight:600}details p{margin:10px 0;max-width:830px}details a,footer a{color:var(--purple);text-decoration:underline}footer{margin-top:36px;padding:24px 0 40px;border-top:1px solid var(--line);flex-wrap:wrap}
-@media(max-width:960px){.grid{grid-template-columns:1fr}article{display:grid;grid-template-columns:40% 60%}figure{display:flex;align-items:center;padding:5%}.mock{width:100%;border-radius:10px}.hero p{max-width:49%}.hero{padding:54px 0}.hero svg{right:-9%}}
-@media(max-width:680px){header{gap:4px}.logo{font-size:17px;gap:6px}nav{gap:12px}nav a:not(:last-of-type){display:none}.hero{padding:45px 0 18px}.hero p{max-width:none;font-size:16px}.hero svg{position:relative;width:100%;height:190px;right:auto;display:block}.row{gap:10px}.mono{letter-spacing:0;font-size:10px}article{display:flex}figure{padding:22px 8% 0}.mock{border-radius:10px 10px 0 0}.body{padding:19px}h1{font-size:clamp(36px,10.8vw,64px)}h2{font-size:23px}}
+@media(max-width:960px){.grid{grid-template-columns:1fr}article{display:grid;grid-template-columns:40% 60%}figure{display:flex;align-items:center;padding:5%}.hero p{max-width:49%}.hero{padding:54px 0}.hero svg{right:-9%}}
+@media(max-width:680px){header{gap:4px}.logo{font-size:17px;gap:6px}nav{gap:12px}nav a:not(:last-of-type){display:none}.hero{padding:45px 0 18px}.hero p{max-width:none;font-size:16px}.hero svg{position:relative;width:100%;height:190px;right:auto;display:block}.row{gap:10px}.mono{letter-spacing:0;font-size:10px}article{display:flex}figure{padding:12px}.body{padding:19px}h1{font-size:clamp(36px,10.8vw,64px)}h2{font-size:23px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 article:nth-child(4){--hi:#ffb884}.light article:nth-child(4){--hi:#934100}
 </style></head>
@@ -91,7 +96,7 @@ article:nth-child(4){--hi:#ffb884}.light article:nth-child(4){--hi:#934100}
 </g><circle cx="495" cy="67" r="11" fill="var(--green)"/><circle cx="113" cy="352" r="6" fill="var(--purple)"/></svg></section>
 <div class="row" id="apps"><h2>Applications</h2><span class="mono">Windows 10 / 11 · 64-bit</span></div>
 <div class="grid" id="cards"></div>
-<p class="note">Illustrative previews with sample data. Downloads are portable ZIP files hosted on GitHub. <span id="status">Release snapshot from 30 Dec 2026.</span></p>
+<p class="note">Select an image to enlarge it. Screenshots and interface previews may show earlier versions or sample data. Downloads are portable ZIP files hosted on GitHub. <span id="status">Release snapshot from 30 Dec 2026.</span></p>
 <noscript><a href="https://github.com/justeric-sudo?tab=repositories">Browse all projects on GitHub</a></noscript>
 <section id="guide"><h2>Getting started</h2>
 <details open><summary>How do I run an app?</summary><p>Extract the entire ZIP to a writable folder. Open BursaDeck.exe (ReelWatch.exe for versions before 0.4.0), ReelFetch-gui.exe, ReelScale-gui.exe or MFPnavigator.exe. Keep your settings and cache when upgrading. Test preview builds in a separate folder.</p>
@@ -101,15 +106,18 @@ article:nth-child(4){--hi:#ffb884}.light article:nth-child(4){--hi:#934100}
 <details><summary>Privacy and code signing</summary><p>This page requests public release and repository data from GitHub, which receives normal connection information. Your color preference is stored in this browser. The site has no analytics. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s privacy statement</a>.</p><p>MFPnavigator shares Windows browser cookies and cache. BursaDeck sends stock symbols and searches to Yahoo Finance. Quotes may be delayed. ReelFetch contacts media providers. ReelScale may download processing tools or models. See each project’s documentation for more information. Check the release notes for signing status before installing any update.</p></details>
 <details><summary>Feedback and release history</summary><p>For MFPnavigator, open Source and browse the downloads folder for older versions. For other apps, use the Releases link on an app to see its changelog and previous downloads. To report a bug, open an issue under Source with the app version, Windows version and steps to reproduce. Remove personal details from screenshots and logs.</p></details></section>
 </main><footer><span>Apogee Technology · Malaysia</span><a href="https://github.com/justeric-sudo">justeric-sudo on GitHub ↗</a></footer>
+<dialog id="viewer" aria-labelledby="caption"><form method="dialog"><strong id="caption"></strong><button aria-label="Close image" autofocus>×</button></form><img alt=""></dialog>
 <script>
 const apps=[{"name":"BursaDeck","repo":"BursaDeck","stars":0,"downloads":11,"versions":[{"tag":"v0.4.1","date":"2026-12-31","preview":false,"url":"https://github.com/justeric-sudo/BursaDeck/releases/download/v0.4.1/BursaDeck-0.4.1-Windows-x64-Portable.zip"},{"tag":"v0.4.0","date":"2026-12-31","preview":false,"url":"https://github.com/justeric-sudo/BursaDeck/releases/download/v0.4.0/BursaDeck-0.4.0-Windows-x64-Portable.zip"},{"tag":"v0.3.0","date":"2026-12-30","preview":false,"url":"https://github.com/justeric-sudo/BursaDeck/releases/download/v0.3.0/ReelWatch-0.3.0-Windows-x64-Portable.zip"},{"tag":"v0.3.0-beta.3","date":"2026-12-30","preview":true,"url":"https://github.com/justeric-sudo/BursaDeck/releases/download/v0.3.0-beta.3/ReelWatch-0.3.0-beta.3-Windows-x64-Portable.zip"},{"tag":"v0.3.0-beta.2","date":"2026-12-30","preview":true,"url":"https://github.com/justeric-sudo/BursaDeck/releases/download/v0.3.0-beta.2/ReelWatch-0.3.0-beta.2-Windows-x64-Portable.zip"},{"tag":"v0.3.0-beta.1","date":"2026-12-29","preview":true,"url":"https://github.com/justeric-sudo/BursaDeck/releases/download/v0.3.0-beta.1/ReelWatch-0.3.0-beta.1-Windows-x64-Portable.zip"},{"tag":"v0.2.8","date":"2026-12-29","preview":false,"url":"https://github.com/justeric-sudo/BursaDeck/releases/download/v0.2.8/ReelWatch-0.2.8-Windows-x64-Portable.zip"},{"tag":"v0.2.4","date":"2026-12-29","preview":false,"url":"https://github.com/justeric-sudo/BursaDeck/releases/download/v0.2.4/ReelWatch-0.2.4-Windows-x64-Portable.zip"}],"desc":"Track Bursa Malaysia stocks, set price alerts and monitor portfolio performance on Windows."},{"name":"ReelFetch","stars":0,"downloads":5,"versions":[{"tag":"v0.9.8","date":"2026-12-30","preview":false,"url":"https://github.com/justeric-sudo/ReelFetch-Rust/releases/download/v0.9.8/ReelFetch-0.9.8-Windows-x64-Portable.zip"},{"tag":"v0.9.7","date":"2026-12-28","preview":false,"url":"https://github.com/justeric-sudo/ReelFetch-Rust/releases/download/v0.9.7/ReelFetch-0.9.7-Windows-x64-Portable.zip"}],"desc":"Download and convert audio and video on Windows with yt-dlp and FFmpeg."},{"name":"ReelScale","stars":0,"downloads":2,"versions":[{"tag":"v0.9.1","date":"2026-12-30","preview":true,"url":"https://github.com/justeric-sudo/ReelScale-Rust/releases/download/v0.9.1/ReelScale-0.9.1-Windows-x64-Portable.zip"}],"desc":"Restore and upscale video on Windows with FFmpeg and optional AI models."}];
 apps.push({name:'MFPnavigator',repo:'MFPnavigator',direct:true,desc:'Open older printer web interfaces with saved favorites and per-device zoom. Use only on trusted, isolated networks.',versions:[{tag:'v1.9.0',url:'https://github.com/justeric-sudo/MFPnavigator/raw/main/downloads/MFPnavigator-1.9.0-win64.zip'}]});
-const previews=[
-'<b>Watchlist<i>···</i></b><em>+1.67%</em>PMETAL · 8869.KL<br><strong>RM 6.68</strong><svg viewBox="0 0 300 70" preserveAspectRatio="none"><path d="M0 53L18 43 25 47 36 31 42 37 61 27 82 39 97 33 118 44 134 30 156 23 174 29 184 20 201 25 223 12 245 19 260 10 277 14 300 3" stroke="#bafb66" stroke-width="2.2" fill="none"/></svg>',
-'<b>Download queue<i>···</i></b><em>76%</em>Coastline.mp4<div class="track"><div style="width:76%"></div></div><em>32%</em>Field recording.wav<div class="track"><div style="width:32%"></div></div>',
-'<b>Video restoration<i>···</i></b><div class="resolution">1080p &nbsp; → &nbsp; 4K</div><em>2×</em>Upscale · Preview',
-'<b>Printer favorites<i>···</i></b><em>125%</em>Office printer<div class="track"></div><em>100%</em>Copy room<div class="track"></div>+ Add favorite'
-];
+const descriptions={
+ BursaDeck:'Dashboard preview with sample stock prices and trends',
+ ReelFetch:'Video download settings in the Windows 3.11 theme',
+ ReelScale:'Processing settings and queue in version 0.6.0',
+ MFPnavigator:'Start screen preview with printer favorites and tabs'
+};
+const viewer=document.getElementById('viewer');
+viewer.onclick=e=>{if(e.target===viewer)viewer.close()};
 const mode=document.getElementById('mode');
 function theme(light){document.documentElement.classList.toggle('light',light);mode.textContent=light?'☾':'☀';mode.title=light?'Use dark mode':'Use light mode'}
 try{theme(localStorage.apogee==='light')}catch{}
@@ -118,7 +126,17 @@ const root='https://github.com/justeric-sudo/';
 const cards=document.getElementById('cards');
 function paint(a,i){
 const repo=root+(a.repo||a.name+'-Rust'),v=a.versions.find(x=>!x.preview)||a.versions[0];
-if(!cards.children[i]){let node=document.createElement('article');node.innerHTML='<figure aria-hidden="true"><div class="mock" style="--ink:'+['#bafb66','#c0a1ff','#73dce9','#ffb884'][i]+'">'+previews[i]+'</div></figure><div class="body"><div class="title"><h3>'+a.name+'</h3><span class="tag"></span></div><p>'+a.desc+'</p><a class="download"></a><div class="links"><a href="'+repo+'#readme">Docs</a><a href="'+repo+'/releases">Releases</a><a href="'+repo+'">Source ↗</a></div><div class="stats"></div></div>';cards.append(node)}
+if(!cards.children[i]){let node=document.createElement('article');node.innerHTML='<figure><a class="shot" href="screenshots/'+a.name+'.png" aria-label="Enlarge '+a.name+' image" title="Click to enlarge"><img src="screenshots/'+a.name+'.png" alt="'+a.name+' — '+descriptions[a.name]+'"></a></figure><div class="body"><div class="title"><h3>'+a.name+'</h3><span class="tag"></span></div><p>'+a.desc+'</p><a class="download"></a><div class="links"><a href="'+repo+'#readme">Docs</a><a href="'+repo+'/releases">Releases</a><a href="'+repo+'">Source ↗</a></div><div class="stats"></div></div>';const shot=node.querySelector('.shot');
+shot.onclick=e=>{
+ if(!viewer.showModal||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+ e.preventDefault();
+ const img=viewer.querySelector('img');
+ img.src=shot.href;
+ img.alt=shot.querySelector('img').alt;
+ document.getElementById('caption').textContent=img.alt;
+ viewer.showModal();
+};
+cards.append(node)}
 const el=cards.children[i],btn=el.querySelector('.download');
 el.querySelector('.tag').textContent=v.tag+(v.preview?' · Preview':'');
 btn.href=v.url||repo+'/releases';btn.textContent=v.url?'↓ Download '+(v.preview?'preview':'for Windows'):'View downloads';btn.setAttribute('aria-label',btn.textContent+' · '+a.name);
