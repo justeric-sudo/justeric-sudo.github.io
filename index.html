@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Apogee Technology — Portable Windows apps</title>
-<meta name="description" content="Download BursaDeck, ReelFetch, ReelScale and MFPnavigator for Windows x64. Find portable ZIPs, setup guides and source code.">
+<title>Apogee Technology — Windows and Android apps</title>
+<meta name="description" content="Download BursaDeck, ReelFetch, ReelScale and MFPnavigator for Windows x64 and PocketDeck for Android. Find portable ZIPs, setup guides and source code.">
 <style>
 *{box-sizing:border-box}html{--bg:#0a0c12;--fg:#f5f6fc;--sub:#adb2c4;--panel:#13161f;--line:#2a2e3a;--green:#bafb66;--purple:#c0a1ff;--blue:#73dce9;color-scheme:dark;scroll-behavior:smooth}
 html.light{--bg:#f7f8fa;--fg:#131627;--sub:#515a6f;--panel:white;--line:#d6dbe4;--green:#386a08;--purple:#6b35be;--blue:#006b7f;color-scheme:light}
@@ -42,9 +42,9 @@ dialog button{flex:none;font-size:22px}
 article:nth-child(4){--hi:#ffb884}.light article:nth-child(4){--hi:#934100}
 </style></head>
 <body><header><a class="logo" href="#"><svg width="34" height="33" viewBox="0 0 36 34" aria-hidden="true"><path fill="var(--green)" d="M0 32 17 2h6L6 32zM14 32l10-18 11 18h-7l-4-7-4 7z"/></svg>Apogee Technology</a><nav><a href="#apps">Apps</a><a href="#guide">Guide</a><a href="https://github.com/justeric-sudo">GitHub ↗</a><button id="mode" aria-label="Switch color theme">☀</button></nav></header>
-<main><section class="hero"><small>Open source &nbsp; / &nbsp; Windows x64</small>
+<main><section class="hero"><small>Windows x64 &nbsp; / &nbsp; Android</small>
 <h1>Portable tools.<br><span>Ready to run.</span></h1>
-<p>Track Malaysian stocks, download media, restore video or manage older printers.</p>
+<p>Track Malaysian stocks, download media, restore video, manage older printers or control a PC from your phone.</p>
 <svg viewBox="0 0 600 420" aria-hidden="true"><defs><linearGradient id="arc" x2="1" y2=".45"><stop stop-color="var(--purple)"/><stop offset=".53" stop-color="var(--purple)"/><stop offset="1" stop-color="var(--green)"/></linearGradient></defs>
 <g fill="none" stroke="url(#arc)" stroke-width="1.35">
 <ellipse cx="305" cy="210" rx="244" ry="84" transform="rotate(-32 305 210)"/>
@@ -94,23 +94,25 @@ article:nth-child(4){--hi:#ffb884}.light article:nth-child(4){--hi:#934100}
 <ellipse cx="305" cy="210" rx="147.2" ry="109.08" transform="rotate(51.599999999999994 305 210)"/>
 <ellipse cx="305" cy="210" rx="145" ry="109.65" transform="rotate(53.5 305 210)"/>
 </g><circle cx="495" cy="67" r="11" fill="var(--green)"/><circle cx="113" cy="352" r="6" fill="var(--purple)"/></svg></section>
-<div class="row" id="apps"><h2>Applications</h2><span class="mono">Windows 10 / 11 · 64-bit</span></div>
+<div class="row" id="apps"><h2>Applications</h2><span class="mono">Windows x64 · Android 9+</span></div>
 <div class="grid" id="cards"></div>
-<p class="note">Select an image to enlarge it. Screenshots and interface previews may show earlier versions or sample data. Downloads are portable ZIP files hosted on GitHub. <span id="status">Release snapshot from 30 Dec 2026.</span></p>
+<p class="note">Select an image to enlarge it. Screenshots and interface previews may show earlier versions or sample data. Downloads are ZIP files hosted on GitHub. <span id="status">Release snapshot from 30 Dec 2026.</span></p>
 <noscript><a href="https://github.com/justeric-sudo?tab=repositories">Browse all projects on GitHub</a></noscript>
 <section id="guide"><h2>Getting started</h2>
-<details open><summary>How do I run an app?</summary><p>Extract the entire ZIP to a writable folder. Open BursaDeck.exe (ReelWatch.exe for versions before 0.4.0), ReelFetch-gui.exe, ReelScale-gui.exe or MFPnavigator.exe. Keep your settings and cache when upgrading. Test preview builds in a separate folder.</p>
+<details open><summary>How do I run an app?</summary><p>For PocketDeck, extract the ZIP on your Android phone and install the APK. Open Connect, tap Pair new PC, then add the phone in Windows Bluetooth settings. Keep PocketDeck visible. See Docs for the full pairing guide.</p><p>For Windows apps, extract the entire ZIP to a writable folder. Open BursaDeck.exe (ReelWatch.exe for versions before 0.4.0), ReelFetch-gui.exe, ReelScale-gui.exe or MFPnavigator.exe. Keep your settings and cache when upgrading. Test preview builds in a separate folder.</p>
 <p>MFPnavigator requires .NET Framework 4.8 and the Windows WebBrowser control. Use it only on trusted, isolated networks. Bare printer addresses use unencrypted HTTP.</p>
 <p>ReelFetch needs external tools including yt-dlp and FFmpeg. Use it only for media you have permission to download. ReelScale offers optional AI components. See each app’s documentation for setup instructions.</p></details>
-<details><summary>How can I check a download?</summary><p>These releases are unsigned. Keep Windows protections enabled. Check the publisher’s GitHub release notes and compare the ZIP against its published SHA-256 checksum when available. Open PowerShell in your download folder and run <code>Get-FileHash .&#92;filename.zip -Algorithm SHA256</code> with the actual ZIP name.</p></details>
-<details><summary>Privacy and code signing</summary><p>This page requests public release and repository data from GitHub, which receives normal connection information. Your color preference is stored in this browser. The site has no analytics. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s privacy statement</a>.</p><p>MFPnavigator shares Windows browser cookies and cache. BursaDeck sends stock symbols and searches to Yahoo Finance. Quotes may be delayed. ReelFetch contacts media providers. ReelScale may download processing tools or models. See each project’s documentation for more information. Check the release notes for signing status before installing any update.</p></details>
-<details><summary>Feedback and release history</summary><p>For MFPnavigator, open Source and browse the downloads folder for older versions. For other apps, use the Releases link on an app to see its changelog and previous downloads. To report a bug, open an issue under Source with the app version, Windows version and steps to reproduce. Remove personal details from screenshots and logs.</p></details></section>
+<details><summary>How can I check a download?</summary><p>The Windows builds are unsigned. PocketDeck uses an Android test signing certificate. Keep Windows protections enabled. Check the publisher’s GitHub release notes and compare the ZIP against its published SHA-256 checksum when available. Open PowerShell in your download folder and run <code>Get-FileHash .&#92;filename.zip -Algorithm SHA256</code> with the actual ZIP name.</p></details>
+<details><summary>Privacy and code signing</summary><p>This page requests public release and repository data from GitHub, which receives normal connection information. Your color preference is stored in this browser. The site has no analytics. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s privacy statement</a>.</p><p>PocketDeck sends input to a paired Bluetooth host and has no internet permission. MFPnavigator shares Windows browser cookies and cache. BursaDeck sends stock symbols and searches to Yahoo Finance. Quotes may be delayed. ReelFetch contacts media providers. ReelScale may download processing tools or models. See each project’s documentation for more information. Check the release notes for signing status before installing any update.</p></details>
+<details><summary>Feedback and release history</summary><p>For MFPnavigator, open Source and browse the downloads folder for older versions. For other apps, use the Releases link on an app to see its changelog and previous downloads. To report a bug, open an issue under Source with the app version, operating system version and steps to reproduce. Remove personal details from screenshots and logs.</p></details></section>
 </main><footer><span>Apogee Technology · Malaysia</span><a href="https://github.com/justeric-sudo">justeric-sudo on GitHub ↗</a></footer>
 <dialog id="viewer" aria-labelledby="caption"><form method="dialog"><strong id="caption"></strong><button aria-label="Close image" autofocus>×</button></form><img alt=""></dialog>
 <script>
 const apps=[{"name":"BursaDeck","repo":"BursaDeck","stars":0,"downloads":11,"versions":[{"tag":"v0.4.1","date":"2026-12-31","preview":false,"url":"https://github.com/justeric-sudo/BursaDeck/releases/download/v0.4.1/BursaDeck-0.4.1-Windows-x64-Portable.zip"},{"tag":"v0.4.0","date":"2026-12-31","preview":false,"url":"https://github.com/justeric-sudo/BursaDeck/releases/download/v0.4.0/BursaDeck-0.4.0-Windows-x64-Portable.zip"},{"tag":"v0.3.0","date":"2026-12-30","preview":false,"url":"https://github.com/justeric-sudo/BursaDeck/releases/download/v0.3.0/ReelWatch-0.3.0-Windows-x64-Portable.zip"},{"tag":"v0.3.0-beta.3","date":"2026-12-30","preview":true,"url":"https://github.com/justeric-sudo/BursaDeck/releases/download/v0.3.0-beta.3/ReelWatch-0.3.0-beta.3-Windows-x64-Portable.zip"},{"tag":"v0.3.0-beta.2","date":"2026-12-30","preview":true,"url":"https://github.com/justeric-sudo/BursaDeck/releases/download/v0.3.0-beta.2/ReelWatch-0.3.0-beta.2-Windows-x64-Portable.zip"},{"tag":"v0.3.0-beta.1","date":"2026-12-29","preview":true,"url":"https://github.com/justeric-sudo/BursaDeck/releases/download/v0.3.0-beta.1/ReelWatch-0.3.0-beta.1-Windows-x64-Portable.zip"},{"tag":"v0.2.8","date":"2026-12-29","preview":false,"url":"https://github.com/justeric-sudo/BursaDeck/releases/download/v0.2.8/ReelWatch-0.2.8-Windows-x64-Portable.zip"},{"tag":"v0.2.4","date":"2026-12-29","preview":false,"url":"https://github.com/justeric-sudo/BursaDeck/releases/download/v0.2.4/ReelWatch-0.2.4-Windows-x64-Portable.zip"}],"desc":"Track Bursa Malaysia stocks, set price alerts and monitor portfolio performance on Windows."},{"name":"ReelFetch","stars":0,"downloads":5,"versions":[{"tag":"v0.9.8","date":"2026-12-30","preview":false,"url":"https://github.com/justeric-sudo/ReelFetch-Rust/releases/download/v0.9.8/ReelFetch-0.9.8-Windows-x64-Portable.zip"},{"tag":"v0.9.7","date":"2026-12-28","preview":false,"url":"https://github.com/justeric-sudo/ReelFetch-Rust/releases/download/v0.9.7/ReelFetch-0.9.7-Windows-x64-Portable.zip"}],"desc":"Download and convert audio and video on Windows with yt-dlp and FFmpeg."},{"name":"ReelScale","stars":0,"downloads":2,"versions":[{"tag":"v0.9.1","date":"2026-12-30","preview":true,"url":"https://github.com/justeric-sudo/ReelScale-Rust/releases/download/v0.9.1/ReelScale-0.9.1-Windows-x64-Portable.zip"}],"desc":"Restore and upscale video on Windows with FFmpeg and optional AI models."}];
 apps.push({name:'MFPnavigator',repo:'MFPnavigator',direct:true,desc:'Open older printer web interfaces with saved favorites and per-device zoom. Use only on trusted, isolated networks.',versions:[{tag:'v1.9.0',url:'https://github.com/justeric-sudo/MFPnavigator/raw/main/downloads/MFPnavigator-1.9.0-win64.zip'}]});
+apps.push({name:'PocketDeck',repo:'PocketDeck',direct:true,android:true,desc:'Use your Android phone as a Bluetooth keyboard and touchpad for Windows 11. Requires Bluetooth HID Device support. No PC helper needed.',versions:[{tag:'v0.2.0',preview:true,url:'https://github.com/justeric-sudo/PocketDeck/raw/main/downloads/PocketDeck-0.2.0-APK.zip'}]});
 const descriptions={
+ PocketDeck:'Android touchpad and keyboard screens',
  BursaDeck:'Dashboard preview with sample stock prices and trends',
  ReelFetch:'Video download settings in the Windows 3.11 theme',
  ReelScale:'Processing settings and queue in version 0.6.0',
@@ -140,6 +142,11 @@ cards.append(node)}
 const el=cards.children[i],btn=el.querySelector('.download');
 el.querySelector('.tag').textContent=v.tag+(v.preview?' · Preview':'');
 btn.href=v.url||repo+'/releases';btn.textContent=v.url?'↓ Download '+(v.preview?'preview':'for Windows'):'View downloads';btn.setAttribute('aria-label',btn.textContent+' · '+a.name);
+if(a.android){
+ btn.textContent='↓ Download Android APK (ZIP)';
+ el.querySelector('.stats').innerHTML='Android 9+ · Bluetooth HID · <a href="'+repo+'/blob/main/downloads/SHA256SUMS.txt">SHA-256</a>';
+ return;
+}
 if(a.direct){
  const link=el.querySelector('.links a:nth-child(2)');
  link.href=repo+'/blob/main/downloads/SHA256SUMS.txt';
